@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>K&amp;M Stajnia Sportowa · Szczecinek</title>
+<meta name="description" content="K&M Stajnia Sportowa w Szczecinku, ul. Sosnowa 34. Pensjonat dla koni, instruktor i trener sportu, ujeżdżalnia 60x60 z kompletem przeszkód, kryty lonżownik, zawody w skokach przez przeszkody. Tel. 607 517 175.">
+<link rel="icon" href="foto/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..900&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE nowoczesny landing w stylu twórców vibe codingu: ciemny, świecący, precyzyjny
+   IDEA produkt premium: stajnia pokazana jak startup, bento, szkło, poświaty
+   PICTURE zdjęcie konia w pochylanej karcie ze świecącą ramką i pływającymi chipami
+   COLOUR prawie czarny #07090a, złamana biel, limonka #d4ff3a, ciepła poświata #ff6b2c
+   TYPE Geist 800 + Geist Mono do etykiet
+   LAYOUT tekst i karta obok siebie; bento 4 kolumny; telefon: jedna kolumna */
+:root{color-scheme:dark;--bg:#07090a;--bg2:#0d1012;--ink:#f2f4ef;--mute:#9aa19a;--dim:#5f665f;--lime:#d4ff3a;--warm:#ff6b2c;--line:rgba(255,255,255,.08);--glass:rgba(255,255,255,.035)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Geist,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.mono{font-family:"Geist Mono",monospace;font-size:13px;letter-spacing:.02em}
+h1,h2,h3{margin:0;letter-spacing:-.04em;line-height:1;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(38px,5vw,68px)}
+h3{font-size:22px;letter-spacing:-.02em;font-weight:700}
+p{margin:0 0 14px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,18px)}
+section{position:relative;padding:clamp(70px,10vw,140px) 0}
+.grad{background:linear-gradient(100deg,var(--ink) 20%,var(--lime) 60%,#9dff8a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 8px;border-radius:999px;border:1px solid var(--line);background:var(--glass);backdrop-filter:blur(10px);color:var(--mute)}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px var(--lime);margin-left:6px;animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.label{color:var(--lime);margin-bottom:16px;display:block}
+/* tło */
+.bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5}
+.b1{width:46vw;height:46vw;left:-10vw;top:-14vw;background:radial-gradient(circle,#3d5a0a,transparent 70%);animation:drift 22s ease-in-out infinite}
+.b2{width:40vw;height:40vw;right:-12vw;top:20vh;background:radial-gradient(circle,#5a2410,transparent 70%);animation:drift 26s ease-in-out infinite reverse}
+@keyframes drift{50%{transform:translate(6vw,8vh) scale(1.1)}}
+.gridbg{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 80%)}
+.grain{position:absolute;inset:-50%;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* nav */
+nav{position:fixed;z-index:50;top:14px;left:50%;transform:translateX(-50%);width:min(1180px,calc(100% - 24px));display:flex;align-items:center;gap:8px;padding:8px 8px 8px 20px;border-radius:999px;border:1px solid var(--line);background:rgba(10,12,13,.6);backdrop-filter:blur(18px) saturate(1.4)}
+.logo{font-weight:600;font-size:15.5px;letter-spacing:-.01em;text-decoration:none;margin-right:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.logo b{color:var(--lime)}
+.lg{height:46px;width:auto;filter:invert(1);mix-blend-mode:screen;margin:-6px 0}
+.logobig{width:min(340px,70%);filter:invert(1);mix-blend-mode:screen;opacity:.92}
+.cbox .lgw{position:absolute;right:clamp(20px,4vw,60px);top:clamp(20px,4vw,50px);width:clamp(110px,16vw,220px);filter:invert(1);mix-blend-mode:screen;opacity:.85;pointer-events:none}
+@media(max-width:700px){.cbox .lgw{position:static;margin-bottom:10px;width:120px}}
+footer .fl{width:150px;filter:invert(1);mix-blend-mode:screen;opacity:.8}
+.nl{display:flex;gap:2px}
+.nl a{text-decoration:none;color:var(--mute);padding:10px 14px;border-radius:999px;transition:.2s;font-size:15px}
+.nl a:hover,.nl a.on{color:var(--ink);background:rgba(255,255,255,.06)}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:11px 22px;border-radius:999px;font-weight:600;font-size:15.5px;text-decoration:none;border:1px solid var(--line);background:var(--glass);color:var(--ink);cursor:pointer;transition:background .25s,border-color .25s,box-shadow .25s;will-change:transform;font-family:inherit}
+.btn:hover{border-color:rgba(255,255,255,.25);background:rgba(255,255,255,.07)}
+.btn.pri{background:var(--lime);border-color:var(--lime);color:#0b0d05;box-shadow:0 0 0 0 rgba(212,255,58,.5),0 10px 40px -10px rgba(212,255,58,.55)}
+.btn.pri:hover{box-shadow:0 0 0 6px rgba(212,255,58,.15),0 10px 50px -8px rgba(212,255,58,.7)}
+.btn svg{width:16px;height:16px}
+/* hero */
+.hero{min-height:100svh;display:grid;align-items:center;padding:130px 0 70px}
+.hgrid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.15fr);gap:clamp(30px,5vw,70px);align-items:center}
+.hero h1{font-size:clamp(48px,6.6vw,100px);margin:22px 0 22px}
+.hero .lead{font-size:clamp(17px,1.5vw,20px);color:var(--mute);max-width:46ch}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.trust{display:flex;flex-wrap:wrap;gap:22px;margin-top:38px;color:var(--dim)}
+.trust span{display:flex;align-items:center;gap:8px}
+.trust span::before{content:"";width:5px;height:5px;background:var(--lime);border-radius:50%}
+.stage{perspective:1200px}
+.tilt{position:relative;border-radius:28px;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.tilt .glow{position:absolute;inset:-1px;border-radius:29px;background:conic-gradient(from var(--a,0deg),transparent 0 60%,var(--lime) 75%,var(--warm) 85%,transparent 100%);animation:spin 6s linear infinite;filter:blur(.5px)}
+@property --a{syntax:"<angle>";initial-value:0deg;inherits:false}
+@keyframes spin{to{--a:360deg}}
+.tilt .ph{position:relative;border-radius:27px;overflow:hidden;margin:1px;aspect-ratio:4/3.6;background:#111}
+.tilt .ph img{width:100%;height:100%;object-fit:cover;object-position:62% 70%;transform:scale(1.06);transition:transform 1.4s cubic-bezier(.2,.8,.2,1)}
+.tilt:hover .ph img{transform:scale(1.1)}
+.tilt .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(7,9,10,.85))}
+.chip{position:absolute;z-index:3;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:16px;border:1px solid rgba(255,255,255,.14);background:rgba(14,17,18,.66);backdrop-filter:blur(14px);box-shadow:0 20px 40px -20px #000;transform:translateZ(60px);white-space:nowrap}
+.chip b{font-size:20px;letter-spacing:-.03em}
+.chip small{display:block;color:var(--mute);font-size:12.5px;line-height:1.2}
+.chip .dot{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:rgba(212,255,58,.14);color:var(--lime)}
+.c1{left:-22px;top:12%}.c2{right:-18px;top:46%}.c3{left:22px;bottom:22px;transform:translateZ(40px)}
+/* marquee */
+.mq{border-block:1px solid var(--line);overflow:hidden;padding:18px 0;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.mq div{display:flex;width:max-content;animation:mq 40s linear infinite}
+.mq span{padding-right:42px;color:var(--mute);white-space:nowrap;display:flex;align-items:center;gap:42px;font-size:15px}
+.mq span::after{content:"✦";color:var(--lime)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* nagłówki sekcji */
+.sh{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:end;justify-content:space-between;margin-bottom:44px}
+.sh p{color:var(--mute);max-width:44ch;margin:0;font-size:17px}
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(210px,auto);gap:14px}
+.cell{position:relative;border-radius:24px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.01));padding:26px;overflow:hidden;isolation:isolate}
+.cell::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(420px circle at var(--mx,-200px) var(--my,-200px),rgba(212,255,58,.12),transparent 45%);opacity:0;transition:opacity .3s}
+.cell::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:radial-gradient(300px circle at var(--mx,-200px) var(--my,-200px),rgba(212,255,58,.7),transparent 50%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .3s;pointer-events:none}
+.cell:hover::before,.cell:hover::after{opacity:1}
+.cell p{color:var(--mute);margin:8px 0 0;font-size:15.5px}
+.cell .big{font-size:clamp(48px,5vw,76px);font-weight:800;letter-spacing:-.05em;line-height:1;white-space:nowrap}
+.cell .big small{font-size:.38em;color:var(--lime);letter-spacing:0;margin-left:4px}
+.w2{grid-column:span 2}.h2{grid-row:span 2}
+.cell.img{padding:0;display:flex;align-items:end}
+.cell.img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.cell.img:hover img{transform:scale(1.05)}
+.cell.img .ov{width:100%;padding:26px;background:linear-gradient(180deg,transparent,rgba(7,9,10,.92) 55%)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tags span{padding:5px 11px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid var(--line);font-size:13.5px;color:#d7dbd3}
+.ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(212,255,58,.1);border:1px solid rgba(212,255,58,.25);margin-bottom:18px}
+.ico svg{width:20px;height:20px;stroke:var(--lime);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+/* oferta: przełącznik */
+.seg{display:inline-flex;flex-wrap:wrap;gap:4px;padding:5px;border-radius:999px;border:1px solid var(--line);background:var(--glass);margin-bottom:26px;position:relative}
+.seg button{position:relative;z-index:1;font:600 15px Geist,sans-serif;min-height:44px;padding:9px 20px;border-radius:999px;border:0;background:transparent;color:var(--mute);cursor:pointer;transition:color .3s}
+.seg button[aria-selected=true]{color:#0b0d05}
+.seg .pill{position:absolute;z-index:0;top:5px;height:calc(100% - 10px);border-radius:999px;background:var(--lime);transition:left .5s cubic-bezier(.2,.8,.2,1),width .5s cubic-bezier(.2,.8,.2,1)}
+.offer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:16px;min-height:460px}
+.offer .pic{position:relative;border-radius:24px;overflow:hidden;border:1px solid var(--line)}
+.offer .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity .8s,transform 1.4s cubic-bezier(.2,.8,.2,1)}
+.offer .pic img.on{opacity:1;transform:scale(1)}
+.offer .txt{border-radius:24px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.01));padding:clamp(24px,3vw,40px);display:flex;flex-direction:column}
+.offer .txt h3{font-size:clamp(30px,3.2vw,44px);letter-spacing:-.04em;font-weight:800;margin-bottom:14px}
+.offer .txt>p{color:var(--mute);font-size:17px}
+.list{list-style:none;padding:0;margin:10px 0 24px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.list li{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.03);border:1px solid var(--line);font-size:15px}
+.list li::before{content:"";flex:none;margin-top:7px;width:7px;height:7px;border-radius:2px;background:var(--lime);box-shadow:0 0 10px var(--lime)}
+.offer .txt .btn{margin-top:auto;align-self:flex-start}
+.fade{animation:fade .6s cubic-bezier(.2,.8,.2,1)}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}}
+/* zawody */
+.tl{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding-top:40px}
+.tl::before{content:"";position:absolute;left:0;right:0;top:12px;height:1px;background:var(--line)}
+.tl .prog{position:absolute;left:0;top:12px;height:1px;width:var(--p,0%);background:linear-gradient(90deg,var(--lime),var(--warm));box-shadow:0 0 14px var(--lime);transition:width .2s linear}
+.ed{position:relative;padding:26px;border-radius:24px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.01));transition:border-color .3s,transform .4s}.ed:hover{border-color:rgba(212,255,58,.45);transform:translateY(-4px)}.ed p{color:var(--mute);margin:0;font-size:15.5px}
+.ed::before{content:"";position:absolute;top:-34px;left:24px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--lime);box-shadow:0 0 12px var(--lime)}
+.ed .r{font-size:clamp(56px,6vw,88px);font-weight:900;letter-spacing:-.06em;line-height:.9;background:linear-gradient(180deg,var(--ink),rgba(242,244,239,.15));-webkit-background-clip:text;background-clip:text;color:transparent}
+.ed .dt{font-weight:700;font-size:19px;margin:16px 0 6px}
+.ed a.mono{display:inline-flex;margin-top:14px;color:var(--lime);text-decoration:none;padding:8px 0}
+.ed a.mono:hover{text-decoration:underline}
+.classes{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px}
+.classes span{padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--glass)}
+/* kontakt */
+.cbox{position:relative;border-radius:32px;padding:clamp(30px,5vw,70px);overflow:hidden;border:1px solid rgba(212,255,58,.25);background:radial-gradient(800px 400px at 85% 0%,rgba(212,255,58,.16),transparent 60%),radial-gradient(600px 400px at 0% 100%,rgba(255,107,44,.14),transparent 60%),var(--bg2)}
+.cbox .phone{display:block;font-size:clamp(46px,9vw,128px);font-weight:900;letter-spacing:-.06em;line-height:.95;text-decoration:none;margin:14px 0 34px;white-space:nowrap;transition:color .3s}
+.cbox .phone:hover{color:var(--lime)}
+.cg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.cg>div{padding:22px;border-radius:20px;border:1px solid var(--line);background:rgba(7,9,10,.55);backdrop-filter:blur(10px)}
+.cg .v{font-weight:700;font-size:19px;margin:6px 0 14px;letter-spacing:-.02em}
+.cg .row{display:flex;flex-wrap:wrap;gap:8px}
+.toast{min-height:20px;margin-top:8px;color:var(--lime)}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--dim);font-size:13.5px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between}
+footer summary{cursor:pointer;min-height:30px;color:var(--mute)}
+footer details p{max-width:720px;margin-top:8px}
+/* cennik */
+.camp{position:relative;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 40px;align-items:center;padding:clamp(26px,4vw,48px);border-radius:28px;margin-bottom:14px;overflow:hidden;border:1px solid rgba(212,255,58,.35);background:radial-gradient(600px 300px at 100% 0%,rgba(212,255,58,.18),transparent 60%),radial-gradient(500px 300px at 0% 100%,rgba(255,107,44,.14),transparent 60%),var(--bg2)}
+.camp h3{font-size:clamp(30px,3.6vw,50px);letter-spacing:-.04em;font-weight:800;margin:16px 0 12px}
+.camp p{color:var(--mute);font-size:17px;margin:0;max-width:52ch}
+.cprice{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding-left:clamp(0px,3vw,40px);border-left:1px solid var(--line)}
+.cprice b{font-size:clamp(60px,7vw,96px);font-weight:900;letter-spacing:-.06em;line-height:.9;white-space:nowrap}
+.cprice b small{font-size:.32em;color:var(--lime);margin-left:6px;letter-spacing:0}
+.cprice span{color:var(--mute);margin-bottom:10px}
+.prices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.pc{position:relative;padding:24px;border-radius:24px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.01));transition:border-color .3s,transform .4s}
+.pc:hover{border-color:rgba(212,255,58,.45);transform:translateY(-4px)}
+.pc.hot{border-color:rgba(212,255,58,.4);box-shadow:0 20px 60px -30px rgba(212,255,58,.45)}
+.pk{display:block;color:var(--lime);margin-bottom:14px}
+.pr{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.pr:last-of-type{border-bottom:0}
+.pr span{font-size:15.5px;color:#d7dbd3}
+.pr b{font-size:22px;letter-spacing:-.03em;white-space:nowrap}
+.note{color:var(--mute);font-size:14px;margin:12px 0 0}
+@media(max-width:1000px){.prices{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.camp{grid-template-columns:minmax(0,1fr)}.cprice{padding-left:0;border-left:0;border-top:1px solid var(--line);padding-top:20px}}
+@media(max-width:560px){.prices{grid-template-columns:minmax(0,1fr)}}
+/* opinie */
+.revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:26px}
+.rev{padding:26px;border-radius:24px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.01));display:flex;flex-direction:column;gap:14px}
+.rev .st{color:var(--lime);letter-spacing:3px;font-size:18px}
+.rev q{font-size:17px;line-height:1.55;quotes:"„" "”"}
+.rev .who{margin-top:auto;display:flex;align-items:center;gap:10px;color:var(--mute);font-size:14.5px}
+.rev .av{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:rgba(212,255,58,.14);color:var(--lime);font-weight:700}
+.revempty{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:20px 40px;justify-content:space-between;padding:30px;border-radius:24px;border:1px dashed rgba(212,255,58,.35);background:rgba(212,255,58,.04)}
+.revempty b{font-size:64px;font-weight:900;letter-spacing:-.05em;line-height:1}
+.revempty .st{color:var(--lime);font-size:26px;letter-spacing:4px}
+/* formularz */
+.fgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(30px,5vw,70px);align-items:start}
+.quick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:26px}
+.qk{display:flex;gap:12px;align-items:center;padding:14px;border-radius:18px;border:1px solid var(--line);background:var(--glass);text-decoration:none;transition:border-color .3s,background .3s}
+.qk:hover{border-color:rgba(212,255,58,.5);background:rgba(212,255,58,.06)}
+.qk span{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(212,255,58,.12);color:var(--lime);font-weight:800;font-size:18px}
+.qk b{display:block;font-size:15.5px}
+.qk small{color:var(--mute);font-size:13px;line-height:1.3;display:block}
+.form{padding:clamp(22px,3vw,36px);border-radius:28px;border:1px solid rgba(212,255,58,.25);background:radial-gradient(500px 260px at 100% 0%,rgba(212,255,58,.1),transparent 60%),var(--bg2);display:grid;gap:16px}
+.topics{display:flex;flex-wrap:wrap;gap:8px}
+.topics button{font:500 14.5px Geist,sans-serif;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--glass);color:var(--mute);cursor:pointer;transition:.25s}
+.topics button:hover{color:var(--ink);border-color:rgba(255,255,255,.25)}
+.topics button[aria-checked=true]{background:var(--lime);border-color:var(--lime);color:#0b0d05;font-weight:600}
+.form .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.form label{display:grid;gap:6px;font-size:14.5px;color:var(--mute)}
+.form label small{color:var(--dim)}
+.form input:not([type=checkbox]),.form textarea{font:16px Geist,sans-serif;color:var(--ink);background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:14px;padding:13px 14px;width:100%;transition:border-color .25s,box-shadow .25s;resize:vertical}
+.form input:focus,.form textarea:focus{outline:none;border-color:var(--lime);box-shadow:0 0 0 4px rgba(212,255,58,.12)}
+.form .bad{border-color:#ff6b6b!important}
+.form .ck{display:flex;gap:10px;align-items:flex-start;color:var(--mute)}
+.form .ck input{width:20px;height:20px;accent-color:var(--lime);flex:none;margin-top:2px}
+.form .btn{justify-self:start;min-height:52px;padding-inline:28px}
+.fmsg{min-height:22px;font-size:15px}
+.fmsg.ok{padding:16px;border-radius:16px;background:rgba(212,255,58,.08);border:1px solid rgba(212,255,58,.3);color:var(--ink)}
+.fmsg .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.fmsg.err{color:#ff8b8b}
+/* pływający przycisk kontaktu */
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.fab>button{display:flex;align-items:center;gap:10px;min-height:54px;padding:12px 22px;border-radius:999px;border:0;background:var(--lime);color:#0b0d05;font:700 16px Geist,sans-serif;cursor:pointer;box-shadow:0 14px 40px -10px rgba(212,255,58,.6)}
+.fab>button i{width:10px;height:10px;border-radius:50%;background:#0b0d05;animation:pulse 1.6s infinite}
+.fabm{display:flex;flex-direction:column;gap:8px;align-items:flex-end;pointer-events:none}
+.fabm a{display:flex;align-items:center;gap:10px;min-height:46px;padding:8px 16px 8px 8px;border-radius:999px;background:rgba(14,17,18,.9);backdrop-filter:blur(12px);border:1px solid var(--line);text-decoration:none;font-weight:600;opacity:0;transform:translateY(14px) scale(.96);transition:opacity .3s,transform .4s cubic-bezier(.2,.8,.2,1)}
+.fabm a span{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:rgba(212,255,58,.14);color:var(--lime)}
+.fab.open .fabm{pointer-events:auto}
+.fab.open .fabm a{opacity:1;transform:none}
+.fab.open .fabm a:nth-child(2){transition-delay:.04s}.fab.open .fabm a:nth-child(3){transition-delay:.08s}.fab.open .fabm a:nth-child(4){transition-delay:.12s}
+.fab.hide{opacity:0;pointer-events:none;transform:translateY(20px)}
+.fab{transition:opacity .3s,transform .3s}
+.pr{cursor:pointer;border-radius:10px;transition:background .2s,padding .2s}
+.pr:hover{background:rgba(212,255,58,.06);padding-inline:8px}
+.pr:hover b{color:var(--lime)}
+@media(max-width:1000px){.revs{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.quick,.form .two{grid-template-columns:minmax(0,1fr)}}
+/* hero z logo */
+.hero{position:relative;overflow:hidden}
+.hbg{position:absolute;inset:0;z-index:-1;background:url(foto/portret.jpg) 78% 40%/cover no-repeat;opacity:.22;-webkit-mask-image:linear-gradient(90deg,transparent 10%,#000 70%);mask-image:linear-gradient(90deg,transparent 10%,#000 70%)}
+.hbg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,var(--bg))}
+.medal{position:relative;width:min(680px,100%);aspect-ratio:1;margin:0 auto;display:grid;place-items:center;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.8,.2,1);cursor:pointer}
+.disc{position:absolute;inset:9%;border-radius:50%;background:radial-gradient(circle at 50% 35%,rgba(255,255,255,.07),rgba(255,255,255,.015) 60%);border:1px solid var(--line);box-shadow:inset 0 0 80px rgba(212,255,58,.06),0 40px 120px -40px rgba(212,255,58,.35);backdrop-filter:blur(6px)}
+.disc::before{content:"";position:absolute;inset:-1px;border-radius:50%;padding:1px;background:conic-gradient(from var(--a,0deg),transparent 0 55%,var(--lime) 72%,var(--warm) 84%,transparent 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spin 7s linear infinite}
+.ring{position:absolute;inset:0;width:100%;height:100%;animation:rot 40s linear infinite;overflow:visible}
+.ring text{font:500 11.5px "Geist Mono",monospace;fill:var(--mute);letter-spacing:.12em}
+@keyframes rot{to{transform:rotate(360deg)}}
+.markw{position:relative;width:84%;aspect-ratio:1;transform:translateZ(50px);filter:drop-shadow(0 0 22px rgba(212,255,58,.35));transition:transform .2s}
+.mark{position:absolute;inset:0;-webkit-mask:url(foto/logo-mask.png) center/contain no-repeat;mask:url(foto/logo-mask.png) center/contain no-repeat;background:radial-gradient(circle at var(--lx,40%) var(--ly,30%),#ffffff 0,var(--lime) 22%,#9dff8a 40%,var(--ink) 62%);clip-path:inset(0 100% 0 0);animation:draw 2.4s cubic-bezier(.6,0,.2,1) .2s forwards}
+@keyframes draw{to{clip-path:inset(0 0 0 0)}}
+.markw.jump{animation:jump .9s cubic-bezier(.3,0,.3,1)}
+@keyframes jump{0%{transform:translateZ(50px)}35%{transform:translateZ(80px) translate(10px,-34px) rotate(-6deg)}70%{transform:translateZ(60px) translate(4px,4px) rotate(2deg)}100%{transform:translateZ(50px)}}
+.medal .c1{left:-4%;top:16%}.medal .c2{right:-6%;top:52%}.medal .c3{left:8%;bottom:8%}
+@media(max-width:860px){.medal{width:min(440px,92%)}.hbg{opacity:.14;-webkit-mask-image:none;mask-image:none}}
+@media(prefers-reduced-motion:reduce){.mark{clip-path:none}}
+/* zawody: dwa filary */
+.pillars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:56px}
+.pil{position:relative;padding:clamp(24px,3vw,38px);border-radius:26px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.01));overflow:hidden;transition:border-color .3s,transform .4s}
+.pil:hover{border-color:rgba(212,255,58,.45);transform:translateY(-4px)}
+.pil .big{font-size:clamp(34px,3.4vw,48px);font-weight:800;letter-spacing:-.04em;line-height:1;margin:14px 0 12px}
+.pil p{color:var(--mute);margin:0 0 16px;font-size:16.5px}
+.pil ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.pil li{padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line);font-size:14px}
+.pil .ico{margin-bottom:0}
+@media(max-width:760px){.pillars{grid-template-columns:minmax(0,1fr)}}
+/* mapa i ocena google */
+.gwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:14px;margin-bottom:26px}
+.gcard{padding:clamp(24px,3vw,36px);border-radius:24px;border:1px solid rgba(212,255,58,.3);background:radial-gradient(400px 220px at 100% 0%,rgba(212,255,58,.12),transparent 60%),var(--bg2);display:flex;flex-direction:column;gap:12px}
+.gcard .g{display:flex;align-items:center;gap:10px;color:var(--mute)}
+.gcard .g b{width:30px;height:30px;border-radius:50%;background:#fff;display:grid;place-items:center;font:800 17px Geist;color:#4285f4}
+.gcard .score{font-size:clamp(64px,7vw,96px);font-weight:900;letter-spacing:-.06em;line-height:.9}
+.gcard .stars{color:var(--lime);font-size:26px;letter-spacing:4px}
+.gmap{position:relative;min-height:340px;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+.gmap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:invert(.92) hue-rotate(180deg) saturate(.7) contrast(.9)}
+@media(max-width:860px){.gwrap{grid-template-columns:minmax(0,1fr)}}
+/* wejście: tylko ruch, treść zawsze widoczna */
+.rv{transform:translateY(28px);transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.rv.in{transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{transform:none}}
+@media(max-width:1000px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.nl{display:none}}
+@media(max-width:860px){.hgrid,.offer{grid-template-columns:minmax(0,1fr)}.offer .pic{min-height:300px}.tl,.cg{grid-template-columns:minmax(0,1fr)}.tl{padding-top:0;gap:30px}.tl::before,.tl .prog{display:none}.ed::before{display:none}.c1{left:10px}.c2{right:10px}}
+@media(max-width:560px){.bento{grid-template-columns:minmax(0,1fr)}.w2{grid-column:auto}.h2{grid-row:auto}.cell.img{min-height:300px}.list{grid-template-columns:minmax(0,1fr)}nav{padding-left:16px}nav .btn{padding:10px 14px}.chip b{font-size:17px}.seg button{padding:9px 14px}}
+</style>
+</head>
+<body>
+<div class="bgfx" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="gridbg"></div><div class="grain"></div></div>
+
+<nav>
+  <a class="logo" href="#top">Witaj na stronie <b>K&amp;M</b> Stajnia Sportowa Szczecinek</a>
+  <div class="nl" id="nl"><a href="#oferta">Oferta</a><a href="#cennik">Cennik</a><a href="#obiekt">Obiekt</a><a href="#zawody">Zawody</a><a href="#opinie">Opinie</a><a href="#formularz">Kontakt</a></div>
+  <a class="btn pri mag" href="#formularz">Napisz do nas</a>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hbg" aria-hidden="true"></div>
+  <div class="wrap hgrid">
+    <div>
+      <a class="badge mono" href="#zawody" style="text-decoration:none"><i></i>Za nami VII edycja zawodów · 12.09.2026 →</a>
+      <h1>Stajnia,<br>w której stawiamy<br><span class="grad">na Twój rozwój.</span></h1>
+      <p class="lead">K&amp;M Stajnia Sportowa w Szczecinku. Pensjonat, trening z trenerem sportu i własny parkur, na którym rozgrywamy zawody w skokach przez przeszkody.</p>
+      <div class="cta">
+        <a class="btn pri mag" href="tel:+48607517175"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>607 517 175</a>
+        <a class="btn mag" href="#oferta">Zobacz ofertę</a>
+      </div>
+      <div class="trust mono"><span>Szczecinek, ul. Sosnowa 34</span><span>Trener na miejscu</span><span>Boksy 3×4 m</span></div>
+    </div>
+    <div class="stage">
+      <div class="tilt" id="tilt">
+        <div class="glow"></div>
+        <div class="ph"><img src="foto/laka.jpg" alt="Trzy gniade konie pasące się na zielonej łące o wschodzie słońca"></div>
+      </div>
+    </div>
+    </div>
+  </div></header>
+
+<div class="mq mono" aria-hidden="true"><div id="mq"></div></div>
+
+<section id="oferta">
+  <div class="wrap">
+    <div class="sh rv"><div><span class="label mono">01 / Oferta</span><h2>Wszystko dla konia<br>i jeźdźca</h2></div><p>Wybierz, co Cię interesuje. Od codziennej opieki po przygotowanie do startów.</p></div>
+    <div class="seg" role="tablist" id="seg"><span class="pill" id="pill"></span></div>
+    <div class="offer">
+      <div class="pic" id="pics"></div>
+      <div class="txt" id="otxt" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section id="cennik">
+  <div class="wrap">
+    <div class="sh rv"><div><span class="label mono">02 / Cennik</span><h2>Proste ceny,<br>bez gwiazdek</h2></div><p>Wybierz jazdę, karnet albo przyjdź na warsztaty. Szczegóły i wolne terminy ustalisz przez telefon.</p></div>
+    <div class="camp rv">
+      <div>
+        <span class="badge mono"><i></i>lato · zapisy telefonicznie</span>
+        <h3>Wakacyjne warsztaty w siodle</h3>
+        <p>Pięć dni z końmi: jazda, opieka nad koniem i życie stajni od środka. Najlepszy sposób na wakacje dla miłośników koni.</p>
+      </div>
+      <div class="cprice"><b>1000<small>zł</small></b><span class="mono">za 5-dniowy udział</span><a class="btn pri mag" href="tel:+48607517175">Zapisz się</a></div>
+    </div>
+    <div class="prices">
+      <div class="pc rv"><span class="mono pk">Jazdy</span>
+        <div class="pr"><span>Jazda konna w grupie</span><b>120 zł</b></div>
+        <div class="pr"><span>Jazda konna indywidualna</span><b>150 zł</b></div>
+        <div class="pr"><span>Skoki</span><b>200 zł</b></div>
+        <div class="pr"><span>Wyjazd w teren</span><b>150 zł</b></div>
+      </div>
+      <div class="pc hot rv"><span class="mono pk">Karnety · ważne miesiąc</span>
+        <div class="pr"><span>1 jazda w tygodniu</span><b>400 zł</b></div>
+        <div class="pr"><span>2 jazdy w tygodniu</span><b>800 zł</b></div>
+        <p class="note">Stały termin w tygodniu i regularny postęp.</p>
+      </div>
+      <div class="pc rv"><span class="mono pk">Terapia i najmłodsi</span>
+        <div class="pr"><span>Hipoterapia</span><b>80 zł</b></div>
+        <div class="pr"><span>Oprowadzanka na koniu</span><b>80 zł</b></div>
+      </div>
+      <div class="pc rv"><span class="mono pk">Zawody</span>
+        <div class="pr"><span>Udział w zawodach na naszym koniu</span><b>200 zł</b></div>
+        <p class="note">+ koszt transportu, wyceniany w zależności od miejsca zawodów.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="obiekt">
+  <div class="wrap">
+    <div class="sh rv"><div><span class="label mono">03 / Obiekt</span><h2>Infrastruktura,<br>która pracuje na wynik</h2></div><p>Najedź na kafelki. Wszystko, czego potrzebuje koń sportowy, w jednym miejscu.</p></div>
+    <div class="bento">
+      <div class="cell img w2 h2 rv"><img src="foto/skok.jpg" alt="Koń z jeźdźcem pokonuje przeszkodę na parkurze" loading="lazy"><div class="ov"><span class="mono" style="color:var(--lime)">parkur</span><h3 style="font-size:30px;margin-top:6px">Ujeżdżalnia 60×60 m</h3><p>Piaszczysty plac z kompletem przeszkód. Oświetlony, więc trenujemy także po zmroku.</p><div class="tags"><span>piasek</span><span>komplet przeszkód</span><span>oświetlenie</span></div></div></div>
+      <div class="cell rv"><div class="big" data-n="3">3<small>×4 m</small></div><p>boksy z metalowymi żłobami i automatycznymi poidłami</p></div>
+      <div class="cell rv"><div class="big" data-n="24">24<small>h</small></div><p>siano dostępne przez całą dobę, pasza 2 lub 3 razy dziennie</p></div>
+      <div class="cell rv"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Kryty lonżownik</h3><p>Praca z koniem bez względu na pogodę.</p></div>
+      <div class="cell rv"><div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 12h16M12 4v16"/></svg></div><h3>Czworobok</h3><p>Wydzielone miejsce do pracy ujeżdżeniowej.</p></div>
+      <div class="cell img w2 rv"><img src="foto/pastwisko2.jpg" alt="Konie na pastwisku" loading="lazy"><div class="ov"><h3>Pastwiska, kwatery i padoki</h3><p>Duże pastwiska na ruch i odpoczynek.</p></div></div>
+      <div class="cell rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/></svg></div><h3>Myjka</h3><p>Zewnętrzna myjka dla koni.</p></div>
+      <div class="cell rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 10 12 3l9 7v10H3z"/><path d="M9 20v-6h6v6"/></svg></div><h3>Zaplecze</h3><p>Pomieszczenie socjalne dla jeźdźców i właścicieli.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="zawody">
+  <div class="wrap">
+    <div class="sh rv"><div><span class="label mono">04 / Zawody</span><h2>Nasz parkur<br>żyje zawodami</h2></div><p>Organizujemy zawody u siebie i jeździmy z naszymi zawodnikami na starty w regionie i dalej.</p></div>
+    <div class="pillars">
+      <div class="pil rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6"/></svg></div>
+        <div class="big">Zawody u nas</div>
+        <p>Na naszym parkurze organizujemy Towarzyskie i Regionalne Zawody w Skokach przez Przeszkody. Startują debiutanci, dzieci i pary w klasie N, a widzowie wchodzą za darmo. Na miejscu odbywają się też egzaminy na odznaki.</p>
+        <ul><li>parkur 60×60 m</li><li>od Debiutów po klasę N</li><li>wstęp wolny</li><li>egzaminy na odznaki</li></ul></div>
+      <div class="pil rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M1 16V7h13v9M14 10h4l4 4v2h-8"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></div>
+        <div class="big">Wyjazdy z zawodnikami</div>
+        <p>Zabieramy naszych zawodników i konie na zawody. Przygotujemy konia i jeźdźca do startu, zorganizujemy transport i będziemy wspierać przy parkurze. Możesz też wystartować na naszym koniu.</p>
+        <ul><li>transport koni</li><li>trener na zawodach</li><li>start na naszym koniu: 200 zł + transport</li></ul>
+        <a class="btn pri mag" href="#formularz" style="margin-top:20px" data-topic="Zawody">Zapytaj o wyjazd</a></div>
+    </div>
+    <div class="tl" id="tl"><div class="prog" id="prog"></div>
+      <div class="ed rv"><div class="r">V</div><div class="dt">7 września 2025</div><p>Niedziela od 10:00. Od Debiutów po klasę P Speed &amp; Music i klasę N. Wsparcie Miasta Szczecinek.</p></div>
+      <div class="ed rv"><div class="r">VI</div><div class="dt">26 kwietnia 2026</div><p>Wiosenna edycja zawodów towarzyskich przy ul. Sosnowej.</p><a class="mono" href="https://livejumping.com/ap/event/16372/competition/227453" target="_blank" rel="noopener">wyniki na LiveJumping ↗</a></div>
+      <div class="ed rv"><div class="r">VII</div><div class="dt">12 września 2026</div><p>Sobota 10:00–18:00. Organizator: Stowarzyszenie Klubu Jeździeckiego K&amp;M Szczecinek.</p></div>
+    </div>
+    <div class="classes mono"><span>Debiuty</span><span>Konkurencje dla dzieci</span><span>Klasa P · Speed &amp; Music</span><span>Klasa N</span></div>
+  </div>
+</section>
+
+<section id="opinie">
+  <div class="wrap">
+    <div class="sh rv"><div><span class="label mono">05 / Opinie</span><h2>Co mówią<br>nasi jeźdźcy</h2></div><p>Prawdziwe opinie z Google. Byłeś u nas? Zostaw swoją, to dla nas bardzo ważne.</p></div>
+    <div class="gwrap">
+      <div class="gcard rv"><div class="g"><b>G</b><span class="mono">opinie w Google</span></div><div class="score" id="gscore">★</div><div class="stars" id="gstars">★★★★★</div><p style="color:var(--mute);margin:0" id="gcount">Zobacz oceny i opinie naszych klientów w Google.</p><a class="btn pri mag" href="https://maps.app.goo.gl/n6BCk72DXUfnPhY37" target="_blank" rel="noopener" style="align-self:flex-start;margin-top:auto">Czytaj opinie ↗</a></div>
+      <div class="gmap rv"><iframe title="K&amp;M Stajnia Sportowa na mapie Google" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=K%26M%20Stajnia%20Sportowa%20Szczecinek&amp;hl=pl&amp;z=15&amp;output=embed"></iframe></div>
+    </div>
+    <div class="revs" id="revs"></div>
+    <div class="cta"><a class="btn mag" href="https://maps.app.goo.gl/n6BCk72DXUfnPhY37" target="_blank" rel="noopener">Zobacz wszystkie opinie w Google ↗</a><a class="btn pri mag" href="https://maps.app.goo.gl/n6BCk72DXUfnPhY37" target="_blank" rel="noopener">Wystaw opinię ★</a></div>
+  </div>
+</section>
+
+<section id="formularz">
+  <div class="wrap">
+    <div class="fgrid">
+      <div class="rv">
+        <span class="label mono">Napisz do nas</span>
+        <h2>Zapytaj o termin<br>albo wolny boks</h2>
+        <p style="color:var(--mute);font-size:17px;max-width:42ch">Wypełnij formularz, a oddzwonimy. Wolisz od razu? Wybierz szybki kontakt.</p>
+        <div class="quick">
+          <a class="qk mag" href="tel:+48607517175"><span>☎</span><div><b>Zadzwoń</b><small>607 517 175</small></div></a>
+          <a class="qk mag" id="smsq" href="sms:+48607517175"><span>✉</span><div><b>Wyślij SMS</b><small>odpiszemy najszybciej, jak się da</small></div></a>
+          <a class="qk mag" href="https://www.facebook.com/p/KM-Stajnia-sportowa-100063589722592/" target="_blank" rel="noopener"><span>f</span><div><b>Facebook</b><small>napisz na naszym profilu</small></div></a>
+          <a class="qk mag" href="https://www.google.com/maps/dir/?api=1&amp;destination=53.663828,16.708062" target="_blank" rel="noopener"><span>➚</span><div><b>Dojazd</b><small>ul. Sosnowa 34, Szczecinek</small></div></a>
+        </div>
+      </div>
+      <form class="form rv" id="form" novalidate>
+        <div class="topics" id="topics" role="radiogroup" aria-label="Czego dotyczy wiadomość"></div>
+        <div class="two">
+          <label>Imię<input id="f-name" name="imie" autocomplete="given-name" required></label>
+          <label>Telefon<input id="f-tel" name="telefon" type="tel" autocomplete="tel" inputmode="tel" required></label>
+        </div>
+        <label>E-mail <small>(opcjonalnie)</small><input id="f-mail" name="email" type="email" autocomplete="email"></label>
+        <label>Wiadomość<textarea id="f-msg" name="wiadomosc" rows="4" placeholder="Np. ile osób, preferowane dni, wiek dziecka…"></textarea></label>
+        <label class="ck"><input type="checkbox" id="f-ok" required> Zgadzam się na kontakt w sprawie mojego zapytania.</label>
+        <button class="btn pri" type="submit" id="f-send">Wyślij zapytanie →</button>
+        <div class="fmsg" id="fmsg" role="status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<div class="fab" id="fab">
+  <div class="fabm" id="fabm">
+    <a href="tel:+48607517175"><span>☎</span>Zadzwoń</a>
+    <a href="sms:+48607517175"><span>✉</span>SMS</a>
+    <a href="#formularz" data-close><span>✎</span>Formularz</a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=53.663828,16.708062" target="_blank" rel="noopener"><span>➚</span>Dojazd</a>
+  </div>
+  <button type="button" id="fabb" aria-expanded="false" aria-label="Szybki kontakt"><i></i>Kontakt</button>
+</div>
+
+<section id="kontakt">
+  <div class="wrap">
+    <div class="cbox rv">
+      <img class="lgw" src="foto/logo.jpg" alt="" aria-hidden="true">
+      <span class="label mono">06 / Kontakt</span>
+      <h2>Wolny boks? Trening?<br>Zadzwoń.</h2>
+      <a class="phone" href="tel:+48607517175">607 517 175</a>
+      <div class="cg">
+        <div><span class="mono" style="color:var(--mute)">adres</span><div class="v">ul. Sosnowa 34, 78-400 Szczecinek</div><p style="color:var(--mute);font-size:15px">Dojazd od ulicy Pilskiej</p><a class="btn mag" href="https://www.google.com/maps/dir/?api=1&amp;destination=53.663828,16.708062" target="_blank" rel="noopener">Wyznacz trasę ↗</a></div>
+        <div><span class="mono" style="color:var(--mute)">telefon</span><div class="v">607 517 175</div><div class="row"><a class="btn pri mag" href="tel:+48607517175">Zadzwoń</a><button class="btn mag" type="button" id="copy">Kopiuj</button></div><div class="toast mono" id="toast" role="status"></div></div>
+        <div><span class="mono" style="color:var(--mute)">social media</span><div class="v">Zobacz nas na co dzień</div><div class="row"><a class="btn mag" href="https://www.instagram.com/stajniasportowa_szczecinek/" target="_blank" rel="noopener">Instagram ↗</a><a class="btn mag" href="https://www.facebook.com/p/KM-Stajnia-sportowa-100063589722592/" target="_blank" rel="noopener">Facebook ↗</a></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img class="fl" src="foto/logo.jpg" alt="Logo K&amp;M Stajnia Sportowa">
+    <span>© K&amp;M Stajnia Sportowa · ul. Sosnowa 34, 78-400 Szczecinek · tel. 607 517 175</span>
+    <details><summary>Zdjęcia poglądowe i licencje</summary>
+      <p>Zdjęcia pochodzą z Wikimedia Commons i nie przedstawiają koni K&amp;M: „2025 Horse of the Year Show” (Bearas, CC BY-SA 4.0); „Horse December 2014-1” (Alvesgaspar, CC BY-SA 4.0); „Horse stables in France” (Philippe Alès, CC BY-SA 4.0); „Horse stable Erlenhof in Gieboldehausen” (Nemracc, CC BY-SA 4.0); „Horses grazing at the Danje Pasture 01, 02” (Ajznponar, CC0); „Dülmen, Umland, 2013, 2066” (Dietmar Rabich, CC BY-SA 4.0).</p>
+    </details>
+  </div>
+</footer>
+
+<script>
+{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,hover=matchMedia('(hover:hover)').matches;
+
+const words=['Pensjonat dla koni','Skoki przez przeszkody','Trener sportu','Jazdy rekreacyjne','Wyjazdy w teren','Hipoterapia','Warsztaty wakacyjne w siodle','Hodowla','Sprzedaż koni','Egzaminy na odznaki'];
+document.getElementById('mq').innerHTML=[...words,...words].map(w=>`<span>${w}</span>`).join('');
+
+/* oferta */
+const O=[
+ {k:'Pensjonat',img:'foto/stajnia.jpg',alt:'Konie w boksach stajni',t:'Pensjonat dla koni',d:'Spokojny dom dla Twojego konia, z opieką na co dzień i miejscem do ruchu.',l:['Boksy 3×4 m','Metalowe żłoby','Automatyczne poidła','Pasza 2 lub 3 razy dziennie','Siano 24 h','Pastwiska i kwatery','Myjka i zaplecze']},
+ {k:'Trening i sport',img:'foto/skok.jpg',alt:'Koń z jeźdźcem w skoku przez przeszkodę',t:'Trening i sport',d:'Na miejscu instruktor i trener sportu. Przygotujemy konia i jeźdźca do startów.',l:['Trening koni','Nauka i doskonalenie jazdy','Parkur z przeszkodami','Wyjazdy na zawody','Egzaminy na odznaki','Zawody na miejscu']},
+ {k:'Rekreacja',img:'foto/pastwisko.jpg',alt:'Konie na pastwisku',t:'Rekreacja i więcej',d:'Jazda dla przyjemności i spokojny kontakt z koniem.',l:['Jazdy rekreacyjne','Wyjazdy w teren','Hipoterapia','Oprowadzanki na koniu','Warsztaty wakacyjne','Warsztaty wakacyjne w siodle','Hodowla','Sprzedaż koni']}];
+const seg=document.getElementById('seg'),pill=document.getElementById('pill'),pics=document.getElementById('pics'),otxt=document.getElementById('otxt');
+seg.insertAdjacentHTML('beforeend',O.map((o,i)=>`<button role="tab" type="button" aria-selected="${i===0}" data-i="${i}">${o.k}</button>`).join(''));
+pics.innerHTML=O.map((o,i)=>`<img src="${o.img}" alt="${o.alt}" class="${i===0?'on':''}" loading="lazy">`).join('');
+const btns=[...seg.querySelectorAll('button')],imgs=[...pics.querySelectorAll('img')];
+const setO=i=>{const o=O[i];btns.forEach((b,j)=>b.setAttribute('aria-selected',j===i));imgs.forEach((m,j)=>m.classList.toggle('on',j===i));
+ const b=btns[i];pill.style.left=b.offsetLeft+'px';pill.style.width=b.offsetWidth+'px';pill.style.top=b.offsetTop+'px';pill.style.height=b.offsetHeight+'px';
+ otxt.innerHTML=`<div class="fade"><span class="mono" style="color:var(--lime)">0${i+1} / 0${O.length}</span><h3 style="margin-top:10px">${o.t}</h3><p>${o.d}</p><ul class="list">${o.l.map(x=>`<li>${x}</li>`).join('')}</ul></div><a class="btn pri mag" href="tel:+48607517175">Zapytaj o szczegóły</a>`;
+ bindMag(otxt)};
+seg.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setO(+b.dataset.i)});
+seg.addEventListener('keydown',e=>{const i=btns.findIndex(b=>b.getAttribute('aria-selected')==='true');if(e.key==='ArrowRight'){setO((i+1)%O.length);btns[(i+1)%O.length].focus()}if(e.key==='ArrowLeft'){const j=(i+O.length-1)%O.length;setO(j);btns[j].focus()}});
+const sro=new ResizeObserver(()=>{const i=btns.findIndex(b=>b.getAttribute('aria-selected')==='true');const b=btns[i];pill.style.left=b.offsetLeft+'px';pill.style.width=b.offsetWidth+'px';pill.style.top=b.offsetTop+'px';pill.style.height=b.offsetHeight+'px'});
+sro.observe(seg);
+
+/* magnetyczne przyciski */
+function bindMag(root){if(reduce||!hover)return;root.querySelectorAll('.mag').forEach(b=>{if(b.dataset.m)return;b.dataset.m=1;
+ b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.22}px,${(e.clientY-r.top-r.height/2)*.3}px)`});
+ b.addEventListener('pointerleave',()=>{b.style.transform=''})})}
+bindMag(document);setO(0);
+
+/* poświata w kafelkach */
+document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.cell');if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')},{passive:true});
+
+/* pochylana karta w hero */
+const tilt=document.getElementById('tilt');
+if(!reduce&&hover){tilt.addEventListener('pointermove',e=>{const r=tilt.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;tilt.style.transform=`rotateY(${x*12}deg) rotateX(${-y*10}deg)`});tilt.addEventListener('pointerleave',()=>{tilt.style.transform=''})}
+document.querySelectorAll('[data-topic]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();pick(a.dataset.topic)}));
+
+/* wejścia, liczniki, oś czasu, aktywne menu */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);
+ const n=e.target.querySelector('[data-n]')||(e.target.dataset.n&&e.target);if(n&&!reduce){const end=+n.dataset.n,sm=n.querySelector('small').outerHTML,t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1200);n.innerHTML=Math.round(end*(1-(1-k)**3))+sm;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const tl=document.getElementById('tl'),prog=document.getElementById('prog'),links=[...document.querySelectorAll('#nl a')];
+const onScroll=()=>{const r=tl.getBoundingClientRect(),k=Math.min(1,Math.max(0,(innerHeight*.85-r.top)/(r.height+innerHeight*.3)));prog.style.setProperty('--p',(k*100).toFixed(1)+'%');
+ let cur='';for(const a of links){const s=document.querySelector(a.getAttribute('href'));if(s.getBoundingClientRect().top<innerHeight*.4)cur=a.getAttribute('href')}links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')===cur))};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* opinie: wklej tu prawdziwe opinie z Google (tylko 5 gwiazdek) */
+/* Automatyczne opinie z Google: wpisz klucz Google Places API (New), ograniczony do domeny strony */
+const GOOGLE_API_KEY='';
+const PLACE_QUERY='K&M Stajnia Sportowa Sosnowa 34 Szczecinek';
+const REVIEWS=[
+ /* {name:'Imię',when:'miesiąc rok',text:'Treść opinii dokładnie jak w Google'}, */
+];
+const revs=document.getElementById('revs'),esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+revs.innerHTML=REVIEWS.length?REVIEWS.map(r=>`<figure class="rev" style="margin:0"><div class="st">★★★★★</div><q>${esc(r.text)}</q><figcaption class="who"><span class="av">${esc(r.name[0])}</span>${esc(r.name)} · ${esc(r.when)} · Google</figcaption></figure>`).join('')
+ :`<div class="revempty"><div><div class="st">★★★★★</div><p style="margin:8px 0 0;color:var(--mute);max-width:46ch">Nasi jeźdźcy i właściciele koni wystawiają nam opinie w Google. Przeczytaj, co piszą.</p></div><a class="btn pri" href="https://maps.app.goo.gl/n6BCk72DXUfnPhY37" target="_blank" rel="noopener">Czytaj opinie ↗</a></div>`;
+
+const showRevs=list=>{revs.innerHTML=list.map(r=>`<figure class="rev rv in" style="margin:0"><div class="st">★★★★★</div><q>${esc(r.text)}</q><figcaption class="who"><span class="av">${esc((r.name||'?')[0])}</span>${esc(r.name)} · ${esc(r.when)} · Google</figcaption></figure>`).join('')};
+if(GOOGLE_API_KEY){fetch('https://places.googleapis.com/v1/places:searchText',{method:'POST',headers:{'Content-Type':'application/json','X-Goog-Api-Key':GOOGLE_API_KEY,'X-Goog-FieldMask':'places.rating,places.userRatingCount,places.reviews'},body:JSON.stringify({textQuery:PLACE_QUERY,languageCode:'pl'})})
+ .then(r=>r.ok?r.json():Promise.reject()).then(d=>{const pl=d.places&&d.places[0];if(!pl)return;
+  if(pl.rating){document.getElementById('gscore').textContent=pl.rating.toFixed(1).replace('.',',');document.getElementById('gcount').textContent=`Średnia z ${pl.userRatingCount} opinii w Google.`}
+  const five=(pl.reviews||[]).filter(r=>r.rating===5&&r.text&&r.text.text).sort((a,b)=>b.text.text.length-a.text.text.length).slice(0,3)
+   .map(r=>({name:r.authorAttribution?.displayName||'Klient',when:r.relativePublishTimeDescription||'',text:r.text.text}));
+  if(five.length)showRevs(five)}).catch(()=>{})}
+
+/* formularz */
+const FORM_ENDPOINT='';/* adres usługi formularzy, np. Web3Forms lub Formspree; pusty = wysyłka SMS-em */
+const TOPICS=['Jazda w grupie','Jazda indywidualna','Skoki','Wyjazd w teren','Karnet','Hipoterapia','Oprowadzanka','Zawody','Warsztaty wakacyjne','Pensjonat','Inne'];
+const topics=document.getElementById('topics');let topic='Jazda w grupie';
+const drawT=()=>{topics.innerHTML=TOPICS.map(t=>`<button type="button" role="radio" aria-checked="${t===topic}">${t}</button>`).join('')};drawT();
+topics.addEventListener('click',e=>{const b=e.target.closest('button');if(b){topic=b.textContent;drawT()}});
+const pick=t=>{topic=TOPICS.includes(t)?t:'Inne';drawT();document.getElementById('formularz').scrollIntoView({behavior:reduce?'auto':'smooth'});setTimeout(()=>document.getElementById('f-name').focus({preventScroll:true}),reduce?0:700)};
+const MAP={'Jazda konna w grupie':'Jazda w grupie','Jazda konna indywidualna':'Jazda indywidualna','Skoki':'Skoki','Wyjazd w teren':'Wyjazd w teren','1 jazda w tygodniu':'Karnet','2 jazdy w tygodniu':'Karnet','Hipoterapia':'Hipoterapia','Oprowadzanka na koniu':'Oprowadzanka','Udział w zawodach na naszym koniu':'Zawody'};
+document.querySelectorAll('.pr').forEach(r=>{r.title='Kliknij, aby zapytać';r.addEventListener('click',()=>pick(MAP[r.querySelector('span').textContent]||'Inne'))});
+document.querySelector('.cprice .btn').addEventListener('click',e=>{e.preventDefault();pick('Warsztaty wakacyjne')});
+const form=document.getElementById('form'),fmsg=document.getElementById('fmsg');
+form.addEventListener('submit',async e=>{e.preventDefault();fmsg.className='fmsg';fmsg.textContent='';
+ const f={name:document.getElementById('f-name'),tel:document.getElementById('f-tel'),mail:document.getElementById('f-mail'),msg:document.getElementById('f-msg'),ok:document.getElementById('f-ok')};
+ let bad=[];[f.name,f.tel].forEach(i=>{const b=!i.value.trim();i.classList.toggle('bad',b);if(b)bad.push(i)});
+ if(f.tel.value.trim()&&f.tel.value.replace(/\D/g,'').length<9){f.tel.classList.add('bad');bad.push(f.tel)}
+ if(!f.ok.checked)bad.push(f.ok);
+ if(bad.length){fmsg.className='fmsg err';fmsg.textContent='Uzupełnij imię, poprawny telefon i zaznacz zgodę.';bad[0].focus();return}
+ const text=`Zapytanie ze strony: ${topic}\nImię: ${f.name.value.trim()}\nTelefon: ${f.tel.value.trim()}${f.mail.value.trim()?'\nE-mail: '+f.mail.value.trim():''}${f.msg.value.trim()?'\n'+f.msg.value.trim():''}`;
+ if(FORM_ENDPOINT){const btn=document.getElementById('f-send');btn.disabled=true;btn.textContent='Wysyłanie…';
+  try{const r=await fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({temat:topic,imie:f.name.value,telefon:f.tel.value,email:f.mail.value,wiadomosc:f.msg.value})});if(!r.ok)throw 0;
+   fmsg.className='fmsg ok';fmsg.textContent='✓ Dziękujemy! Oddzwonimy najszybciej, jak to możliwe.';form.reset()}
+  catch(_){fmsg.className='fmsg err';fmsg.textContent='Nie udało się wysłać. Zadzwoń: 607 517 175.'}
+  btn.disabled=false;btn.textContent='Wyślij zapytanie →';return}
+ const sms='sms:+48607517175?&body='+encodeURIComponent(text);
+ fmsg.className='fmsg ok';fmsg.innerHTML=`<b>Prawie gotowe.</b> Wyślij wiadomość SMS-em albo skopiuj ją i zadzwoń.<div class="row"><a class="btn pri" href="${sms}">Wyślij SMS</a><button type="button" class="btn" id="cpy">Kopiuj treść</button><a class="btn" href="tel:+48607517175">Zadzwoń</a></div>`;
+ document.getElementById('cpy').addEventListener('click',async ev=>{try{await navigator.clipboard.writeText(text);ev.target.textContent='✓ Skopiowano'}catch(_){ev.target.textContent='Nie udało się skopiować'}})});
+
+/* pływający kontakt */
+const fab=document.getElementById('fab'),fabb=document.getElementById('fabb');
+fabb.addEventListener('click',()=>{const o=fab.classList.toggle('open');fabb.setAttribute('aria-expanded',o)});
+fab.querySelectorAll('[data-close]').forEach(a=>a.addEventListener('click',()=>{fab.classList.remove('open');fabb.setAttribute('aria-expanded',false)}));
+document.addEventListener('click',e=>{if(!fab.contains(e.target)){fab.classList.remove('open');fabb.setAttribute('aria-expanded',false)}});
+const fio=new IntersectionObserver(es=>{fab.classList.toggle('hide',es.some(e=>e.isIntersecting))},{threshold:.2});fio.observe(document.getElementById('formularz'));
+
+document.getElementById('copy').addEventListener('click',async()=>{const t=document.getElementById('toast');try{await navigator.clipboard.writeText('607517175');t.textContent='✓ skopiowano'}catch(_){t.textContent='607 517 175'}});
+}
+</script>
+</body>
+</html>
