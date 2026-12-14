@@ -29,7 +29,7 @@ h2{font-size:clamp(36px,4.6vw,60px)}
 h3{font-size:21px;letter-spacing:-.02em;font-weight:700}
 p{margin:0 0 14px}
 .wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,18px)}
-section{position:relative;padding:clamp(70px,9vw,130px) 0}#oferta{padding-top:clamp(30px,4vw,60px)}
+section{position:relative;padding:clamp(30px,4vw,55px) 0}
 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .badge{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 10px;border-radius:999px;border:1px solid var(--line);background:var(--glass);backdrop-filter:blur(10px);color:var(--mute);box-shadow:0 6px 20px -12px rgba(80,55,25,.3)}
 .badge i{width:8px;height:8px;border-radius:50%;background:var(--warm);box-shadow:0 0 0 4px rgba(111,127,62,.18);margin-left:4px;animation:pulse 2s infinite}
@@ -130,7 +130,7 @@ nav.solid{background:rgba(245,239,227,.82);backdrop-filter:blur(16px) saturate(1
 .cprice b small{font-size:.32em;margin-left:6px;letter-spacing:0}
 .cprice span{color:#efe4d0;margin-bottom:10px}
 .cprice .btn.pri{background:#fff;color:var(--lime);box-shadow:0 12px 30px -12px rgba(0,0,0,.35)}
-.prices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
 .pc{position:relative;padding:24px;border-radius:22px;transition:transform .4s,border-color .3s}
 .pc:hover{transform:translateY(-4px);border-color:rgba(139,90,43,.3)}
 .pc.hot{border:1.5px solid rgba(139,90,43,.45)}
@@ -141,7 +141,7 @@ nav.solid{background:rgba(245,239,227,.82);backdrop-filter:blur(16px) saturate(1
 .pr span{font-size:15.5px;color:var(--ink)}
 .pr b{font-family:'Playfair Display',Georgia,serif;font-size:21px;letter-spacing:-.03em;white-space:nowrap}
 .pr:hover b{color:var(--lime)}
-.note{color:var(--mute);font-size:14px;margin:12px 0 0}
+.note{color:var(--mute);font-size:14px;margin:2px 0 0}
 /* zawody */
 .pillars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:56px}
 .pil{position:relative;padding:clamp(24px,3vw,38px);border-radius:24px;overflow:hidden;transition:transform .4s,border-color .3s}
@@ -245,14 +245,14 @@ footer details p{max-width:720px;margin-top:8px}
 @media(max-width:700px){.camp{grid-template-columns:minmax(0,1fr)}.cprice{padding-left:0;border-left:0;border-top:1px solid rgba(255,255,255,.3);padding-top:20px}.cbox .lgw{position:static;margin-bottom:10px;width:110px}}
 @media(max-width:560px){.bento,.prices{grid-template-columns:minmax(0,1fr)}.w2{grid-column:auto}.h2{grid-row:auto}.cell.img{min-height:300px}.list,.quick,.form .two{grid-template-columns:minmax(0,1fr)}.seg button{padding:9px 14px}nav .btn{padding:10px 16px;min-height:44px}}
 
-.tm2{display:none}@media(hover:none){.hm2{display:none}.tm2{display:inline}}html,body{overflow-x:hidden}@media(max-width:560px){nav{padding:12px 16px;gap:8px}nav .hm{display:none}nav .logo{font-size:15px;white-space:nowrap}nav .btn{padding:10px 16px;font-size:14px;white-space:nowrap;min-height:42px}.seg{display:flex;flex-wrap:nowrap;width:100%}.seg button{flex:1 1 auto;padding:9px 8px;font-size:14px;white-space:nowrap}.bento{grid-auto-rows:auto}.bento>*{min-height:0}.horse{max-width:320px}.badge{font-size:11px}input,select,textarea{font-size:16px!important}.hero h1{font-size:clamp(30px,8.6vw,40px)}.sh{gap:12px}.btn{min-height:46px}}.rev q{display:-webkit-box;-webkit-line-clamp:7;-webkit-box-orient:vertical;overflow:hidden}.rev.open q{display:block;-webkit-line-clamp:unset}.rev{cursor:pointer}.rev .more{font-size:12px;color:var(--lime);font-weight:700}.rev.open .more,.rev.short .more{display:none}.ltxt{z-index:2;position:absolute;left:0;right:0;bottom:14%;text-align:center;font:400 clamp(36px,4.6vw,54px) "Great Vibes",cursive;color:#6b4320;letter-spacing:.01em;pointer-events:none}.pens{margin-top:0;background:#fff;border:1px solid var(--line);border-radius:26px;box-shadow:var(--shadow);padding:clamp(24px,3.5vw,44px)}.pens h3{font-size:clamp(28px,3vw,40px);margin:0}.pens .pq{color:var(--mute);font-size:17px;margin:6px 0 22px}.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.pbox{background:#faf6ee;border:1px solid var(--line);border-radius:18px;padding:20px 22px}.pbox.wide{grid-column:1/-1}.pbox.wide ul{columns:2 260px;column-gap:28px}.pbox .pk{color:var(--lime)}.pbox ul{list-style:none;padding:0;margin:12px 0 0}.pbox li{position:relative;padding-left:22px;color:var(--ink);margin:0 0 9px;font-size:15.5px;line-height:1.5;break-inside:avoid}.pbox li::before{content:"";position:absolute;left:4px;top:9px;width:7px;height:7px;transform:rotate(45deg);background:var(--warm)}@media(max-width:700px){.pgrid{grid-template-columns:minmax(0,1fr)}}.pens[hidden]{display:none}.pend{font-family:"Playfair Display",Georgia,serif;font-size:clamp(19px,2vw,24px);color:var(--ink);margin:26px 0 0;max-width:60ch}.galcta{display:flex;align-items:center;justify-content:space-between;gap:20px 40px;flex-wrap:wrap;padding:clamp(24px,3vw,36px) clamp(24px,3.5vw,44px);border-radius:24px;background:radial-gradient(120% 160% at 100% 0%,rgba(230,196,142,.55),transparent 60%),linear-gradient(110deg,#7a5434,#9a6d44);border:1px solid rgba(199,154,91,.45);box-shadow:0 30px 70px -34px rgba(80,55,25,.7),0 0 0 6px rgba(199,154,91,.08);margin:60px 0 30px}.galcta h3{color:#fbf8f2;font-size:clamp(24px,2.6vw,32px);margin:0 0 8px}.galcta p{color:#f3e7d3;margin:0;max-width:60ch;font-size:16.5px}.galcta .btn{background:#fbf8f2;color:#5a3a1c;text-decoration:none;border:0;min-height:52px;padding-inline:30px;box-shadow:0 12px 30px -10px rgba(199,154,91,.7);cursor:pointer}.galbox{position:fixed;inset:0;z-index:200;background:rgba(30,22,14,.92);display:flex;align-items:center;justify-content:center;padding:20px}.galbox[hidden]{display:none}.galbox figure{margin:0;text-align:center}.galbox img{max-width:min(92vw,1200px);max-height:80vh;border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.5)}.galbox.empty img{display:none}.galbox figcaption{color:#e8dcc6;margin-top:14px;font-size:15px}.galbox.empty figcaption{font:400 clamp(28px,4vw,40px) "Playfair Display",serif}.galx,.galnav{position:absolute;border:0;background:rgba(255,255,255,.12);color:#fff;width:52px;height:52px;border-radius:50%;font-size:30px;line-height:1;cursor:pointer}.galx{top:18px;right:18px}.galnav.prev{left:18px}.galnav.next{right:18px}.galbox.empty .galnav{display:none}.galx:hover,.galnav:hover{background:rgba(255,255,255,.25)}</style>
+.tm2{display:none}@media(hover:none){.hm2{display:none}.tm2{display:inline}}html,body{overflow-x:hidden}@media(max-width:560px){nav{padding:12px 16px;gap:8px}nav .hm{display:none}nav .logo{font-size:15px;white-space:nowrap}nav .btn{padding:10px 16px;font-size:14px;white-space:nowrap;min-height:42px}.seg{display:flex;flex-wrap:nowrap;width:100%}.seg button{flex:1 1 auto;padding:9px 8px;font-size:14px;white-space:nowrap}.bento{grid-auto-rows:auto}.bento>*{min-height:0}.horse{max-width:320px}.badge{font-size:11px}input,select,textarea{font-size:16px!important}.hero h1{font-size:clamp(30px,8.6vw,40px)}.sh{gap:12px}.btn{min-height:46px}}.rev q{display:-webkit-box;-webkit-line-clamp:7;-webkit-box-orient:vertical;overflow:hidden}.rev.open q{display:block;-webkit-line-clamp:unset}.rev{cursor:pointer}.rev .more{font-size:12px;color:var(--lime);font-weight:700}.rev.open .more,.rev.short .more{display:none}.ltxt{z-index:2;position:absolute;left:0;right:0;bottom:14%;text-align:center;font:400 clamp(36px,4.6vw,54px) "Great Vibes",cursive;color:#6b4320;letter-spacing:.01em;pointer-events:none}.pens{margin-top:0;background:#fff;border:1px solid var(--line);border-radius:26px;box-shadow:var(--shadow);padding:clamp(24px,3.5vw,44px)}.pens h3{font-size:clamp(28px,3vw,40px);margin:0}.pens .pq{color:var(--mute);font-size:17px;margin:6px 0 22px}.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.pbox{background:#faf6ee;border:1px solid var(--line);border-radius:18px;padding:20px 22px}.pbox.wide{grid-column:1/-1}.pbox.wide ul{columns:2 260px;column-gap:28px}.pbox .pk{color:var(--lime)}.pbox ul{list-style:none;padding:0;margin:12px 0 0}.pbox li{position:relative;padding-left:22px;color:var(--ink);margin:0 0 9px;font-size:15.5px;line-height:1.5;break-inside:avoid}.pbox li::before{content:"";position:absolute;left:4px;top:9px;width:7px;height:7px;transform:rotate(45deg);background:var(--warm)}@media(max-width:700px){.pgrid{grid-template-columns:minmax(0,1fr)}}.pens[hidden]{display:none}.pend{font-family:"Playfair Display",Georgia,serif;font-size:clamp(19px,2vw,24px);color:var(--ink);margin:26px 0 0;max-width:60ch}.galcta{display:flex;align-items:center;justify-content:space-between;gap:20px 40px;flex-wrap:wrap;padding:clamp(24px,3vw,36px) clamp(24px,3.5vw,44px);border-radius:24px;background:radial-gradient(120% 160% at 100% 0%,rgba(230,196,142,.55),transparent 60%),linear-gradient(110deg,#7a5434,#9a6d44);border:1px solid rgba(199,154,91,.45);box-shadow:0 30px 70px -34px rgba(80,55,25,.7),0 0 0 6px rgba(199,154,91,.08);margin:60px 0 30px}.galcta h3{color:#fbf8f2;font-size:clamp(24px,2.6vw,32px);margin:0 0 8px}.galcta p{color:#f3e7d3;margin:0;max-width:60ch;font-size:16.5px}.galcta .btn{background:#fbf8f2;color:#5a3a1c;text-decoration:none;border:0;min-height:52px;padding-inline:30px;box-shadow:0 12px 30px -10px rgba(199,154,91,.7);cursor:pointer}.galbox{position:fixed;inset:0;z-index:200;background:rgba(30,22,14,.92);display:flex;align-items:center;justify-content:center;padding:20px}.galbox[hidden]{display:none}.galbox figure{margin:0;text-align:center}.galbox img{max-width:min(92vw,1200px);max-height:80vh;border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.5)}.galbox.empty img{display:none}.galbox figcaption{color:#e8dcc6;margin-top:14px;font-size:15px}.galbox.empty figcaption{font:400 clamp(28px,4vw,40px) "Playfair Display",serif}.galx,.galnav{position:absolute;border:0;background:rgba(255,255,255,.12);color:#fff;width:52px;height:52px;border-radius:50%;font-size:30px;line-height:1;cursor:pointer}.galx{top:18px;right:18px}.galnav.prev{left:18px}.galnav.next{right:18px}.galbox.empty .galnav{display:none}.galx:hover,.galnav:hover{background:rgba(255,255,255,.25)}.pr span{min-width:0}.pr b{flex-shrink:0;white-space:nowrap}</style>
 </head>
 <body>
 <div class="bgfx" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="gridbg"></div><div class="grain"></div></div>
 
 <nav>
   <a class="logo" href="#top"><span class="hm">Witaj na stronie </span><b>K&amp;M</b> Stajnia Sportowa<span class="hm"> Szczecinek</span></a>
-  <div class="nl" id="nl"><a href="#oferta">Oferta</a><a href="#cennik">Cennik</a><a href="#onas">O nas</a><a href="#zawody">Zawody</a><a href="#opinie">Opinie</a><a href="#kontakt">Kontakt</a></div>
+  <div class="nl" id="nl"><a href="#oferta">Oferta</a><a href="#cennik">Cennik</a><a href="#onas">O nas</a><a href="#opinie">Opinie</a><a href="#kontakt">Kontakt</a></div>
   <span class="btn pri" aria-disabled="true" title="Gra już wkrótce" style="cursor:default;opacity:.9">Zagraj</span>
 </nav>
 
@@ -415,20 +415,27 @@ let sx=0;box.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive
         <div class="pr"><span>Jazda konna w grupie</span><b>120 zł</b></div>
         <div class="pr"><span>Jazda konna indywidualna</span><b>150 zł</b></div>
         <div class="pr"><span>Skoki</span><b>200 zł</b></div>
-        <div class="pr"><span>Wyjazd w teren</span><b>150 zł</b></div>
+        <div class="pr"><span>Wyjazd w teren</span><b>120 zł</b></div>
       </div>
       <div class="pc hot rv"><span class="mono pk">Karnety · ważne miesiąc</span>
         <div class="pr"><span>1 jazda w tygodniu</span><b>400 zł</b></div>
-        <div class="pr"><span>2 jazdy w tygodniu</span><b>800 zł</b></div>
+        <div class="pr"><span>2 jazdy w tygodniu</span><b>700 zł</b></div>
         <p class="note">Stały termin w tygodniu i regularny postęp.</p>
       </div>
       <div class="pc rv"><span class="mono pk">Terapia i najmłodsi</span>
         <div class="pr"><span>Hipoterapia</span><b>80 zł</b></div>
         <div class="pr"><span>Oprowadzanka na koniu</span><b>80 zł</b></div>
+        <p class="note">Czas ok. 40 min (w tym czyszczenie i siodłanie konia).</p>
       </div>
       <div class="pc rv"><span class="mono pk">Zawody</span>
         <div class="pr"><span>Udział w zawodach na naszym koniu</span><b>200 zł</b></div>
-        <p class="note">+ koszt transportu, wyceniany w zależności od miejsca zawodów.</p>
+        <p class="note">+ koszt transportu, wyceniany<br>w zależności od miejsca zawodów.</p>
+      </div>
+      <div class="pc rv"><span class="mono pk">Pensjonat</span>
+        <div class="pr"><span>Boks</span><b>1400 zł</b></div>
+        <div class="pr"><span>Wolny wybieg</span><b>1200 zł</b></div>
+        <p class="note">Cena za miesiąc.</p>
+        <p class="note">Więcej szczegółów – <a href="tel:+48607517175" style="color:var(--lime);font-weight:700">zadzwoń</a>.</p>
       </div>
     </div>
   </div>
@@ -436,53 +443,43 @@ let sx=0;box.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive
 
 <section id="onas">
   <div class="wrap">
-    <div class="sh rv"><div><span class="label mono">O nas</span><h2>Poznaj<br>K&amp;M Stajnię Sportową</h2></div><p>Tu wkrótce pojawi się opowieść o nas.</p></div>
+    <div class="sh rv"><div><span class="label mono">03 / O nas</span><h2>Poznaj<br>K&amp;M Stajnię Sportową</h2></div></div>
+    <div class="pens rv" style="margin-bottom:28px">
+      <h3>Pasja, doświadczenie i&nbsp;dobro koni</h3>
+      <p class="pq">Jesteśmy stajnią z&nbsp;wieloletnim doświadczeniem w&nbsp;sporcie jeździeckim. Trenujemy, startujemy i&nbsp;organizujemy zawody, a&nbsp;każdego dnia dbamy o&nbsp;to, by konie i&nbsp;jeźdźcy czuli się u&nbsp;nas jak w&nbsp;domu.</p>
+      <div class="pgrid">
+        <div class="pbox"><span class="mono pk">Sport i zawody</span><ul>
+          <li>Wieloletnie doświadczenie w jeździectwie</li>
+          <li>Aktywnie startujemy w zawodach</li>
+          <li>Na miejscu organizujemy zawody towarzyskie i regionalne</li>
+          <li>Własny transport koni na zawody</li>
+        </ul></div>
+        <div class="pbox"><span class="mono pk">Szkolenie</span><ul>
+          <li>Instruktor PZJ na miejscu</li>
+          <li>Organizacja odznak PZJ na miejscu</li>
+          <li>Uczymy z myślą o bezpieczeństwie i rozwoju jeźdźca</li>
+        </ul></div>
+        <div class="pbox"><span class="mono pk">Zaufani specjaliści</span><ul>
+          <li>Współpraca z kliniką dla koni</li>
+          <li>Stała opieka weterynarzy</li>
+          <li>Fizjoterapeutka dla koni</li>
+          <li>Doświadczony kowal</li>
+        </ul></div>
+        <div class="pbox"><span class="mono pk">Dobrostan koni</span><ul>
+          <li>Zdrowie i dobre samopoczucie koni są dla nas najważniejsze</li>
+          <li>Dbamy o komfort ich codziennego życia</li>
+          <li>Ruch, pastwiska i spokojne otoczenie</li>
+        </ul></div>
+      </div>
+      <p class="pend">Zadowolony koń to szczęśliwy jeździec. Dlatego każdego dnia dbamy o jedno i drugie.</p>
+    </div>
     <a class="btn pri mag rv" href="galeria.html">Zobacz galerię zdjęć →</a>
-  </div>
-</section>
-
-<section id="obiekt">
-  <div class="wrap">
-    <div class="sh rv"><div><span class="label mono">03 / Obiekt</span><h2>Infrastruktura,<br>która pracuje na wynik</h2></div><p>Wszystko, czego potrzebuje koń sportowy, w jednym miejscu.</p></div>
-    <div class="bento">
-      <div class="cell img w2 h2 rv"><img src="foto/skok.jpg" alt="Koń z jeźdźcem pokonuje przeszkodę na parkurze" loading="lazy"><div class="ov"><span class="mono" style="color:var(--lime)">parkur</span><h3 style="font-size:30px;margin-top:6px">Ujeżdżalnia 60×60 m</h3><p>Piaszczysty plac z kompletem przeszkód. Oświetlony, więc trenujemy także po zmroku.</p><div class="tags"><span>piasek</span><span>komplet przeszkód</span><span>oświetlenie</span></div></div></div>
-      <div class="cell rv"><div class="big" data-n="3">3<small>×4 m</small></div><p>boksy z metalowymi żłobami i automatycznymi poidłami</p></div>
-      <div class="cell rv"><div class="big" data-n="24">24<small>h</small></div><p>siano dostępne przez całą dobę, pasza 2 lub 3 razy dziennie</p></div>
-      <div class="cell rv"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Kryty lonżownik</h3><p>Praca z koniem bez względu na pogodę.</p></div>
-      <div class="cell rv"><div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 12h16M12 4v16"/></svg></div><h3>Czworobok</h3><p>Wydzielone miejsce do pracy ujeżdżeniowej.</p></div>
-      <div class="cell img w2 rv"><img src="foto/pastwisko2.jpg" alt="Konie na pastwisku" loading="lazy"><div class="ov"><h3>Pastwiska, kwatery i padoki</h3><p>Duże pastwiska na ruch i odpoczynek.</p></div></div>
-      <div class="cell rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/></svg></div><h3>Myjka</h3><p>Zewnętrzna myjka dla koni.</p></div>
-      <div class="cell rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 10 12 3l9 7v10H3z"/><path d="M9 20v-6h6v6"/></svg></div><h3>Zaplecze</h3><p>Pomieszczenie socjalne dla jeźdźców i właścicieli.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="zawody">
-  <div class="wrap">
-    <div class="sh rv"><div><span class="label mono">04 / Zawody</span><h2>Nasz parkur<br>żyje zawodami</h2></div><p>Organizujemy zawody u siebie i jeździmy z naszymi zawodnikami na starty w regionie i dalej.</p></div>
-    <div class="pillars">
-      <div class="pil rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6"/></svg></div>
-        <div class="big">Zawody u nas</div>
-        <p>Na naszym parkurze organizujemy Towarzyskie i Regionalne Zawody w Skokach przez Przeszkody. Startują debiutanci, dzieci i pary w klasie N, a widzowie wchodzą za darmo. Na miejscu odbywają się też egzaminy na odznaki.</p>
-        <ul><li>parkur 60×60 m</li><li>od Debiutów po klasę N</li><li>wstęp wolny</li><li>egzaminy na odznaki</li></ul></div>
-      <div class="pil rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M1 16V7h13v9M14 10h4l4 4v2h-8"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></div>
-        <div class="big">Wyjazdy z zawodnikami</div>
-        <p>Zabieramy naszych zawodników i konie na zawody. Przygotujemy konia i jeźdźca do startu, zorganizujemy transport i będziemy wspierać przy parkurze. Możesz też wystartować na naszym koniu.</p>
-        <ul><li>transport koni</li><li>trener na zawodach</li><li>start na naszym koniu: 200 zł + transport</li></ul>
-        <a class="btn pri mag" href="#kontakt" style="margin-top:20px" data-topic="Zawody">Zapytaj o wyjazd</a></div>
-    </div>
-    <div class="tl" id="tl"><div class="prog" id="prog"></div>
-      <div class="ed rv"><div class="r">V</div><div class="dt">7 września 2025</div><p>Niedziela od 10:00. Od Debiutów po klasę P Speed &amp; Music i klasę N. Wsparcie Miasta Szczecinek.</p></div>
-      <div class="ed rv"><div class="r">VI</div><div class="dt">26 kwietnia 2026</div><p>Wiosenna edycja zawodów towarzyskich przy ul. Sosnowej.</p><a class="mono" href="https://livejumping.com/ap/event/16372/competition/227453" target="_blank" rel="noopener">wyniki na LiveJumping ↗</a></div>
-      <div class="ed rv"><div class="r">VII</div><div class="dt">12 września 2026</div><p>Sobota 10:00–18:00. Organizator: Stowarzyszenie Klubu Jeździeckiego K&amp;M Szczecinek.</p></div>
-    </div>
-    <div class="classes mono"><span>Debiuty</span><span>Konkurencje dla dzieci</span><span>Klasa P · Speed &amp; Music</span><span>Klasa N</span></div>
   </div>
 </section>
 
 <section id="opinie">
   <div class="wrap">
-    <div class="sh rv"><div><span class="label mono">05 / Opinie</span><h2>Co mówią<br>nasi jeźdźcy</h2></div><p>Prawdziwe opinie z Google. Byłeś u nas? Zostaw swoją, to dla nas bardzo ważne.</p></div>
+    <div class="sh rv"><div><span class="label mono">04 / Opinie</span><h2>Co mówią<br>nasi jeźdźcy</h2></div><p>Prawdziwe opinie z Google. Byłeś u nas? Zostaw swoją, to dla nas bardzo ważne.</p></div>
     <div class="gwrap">
       <div class="gcard rv"><div class="g"><b>G</b><span class="mono">opinie w Google</span></div><div class="score" id="gscore" style="display:none">★</div><div class="stars" id="gstars">★★★★★</div><p style="color:var(--mute);margin:0" id="gcount">Wszystkie opinie poniżej to 5 gwiazdek w Google.</p><a class="btn pri mag" href="https://maps.app.goo.gl/n6BCk72DXUfnPhY37" target="_blank" rel="noopener" style="align-self:flex-start;margin-top:auto">Czytaj opinie ↗</a></div>
       <div class="gmap rv"><iframe title="K&amp;M Stajnia Sportowa na mapie Google" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=K%26M%20Stajnia%20Sportowa%20Szczecinek&amp;hl=pl&amp;z=15&amp;output=embed"></iframe></div>
@@ -507,7 +504,7 @@ let sx=0;box.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive
   <div class="wrap">
     <div class="cbox rv">
       <img class="lgw" src="foto/logo.jpg" alt="" aria-hidden="true">
-      <span class="label mono">06 / Kontakt</span>
+      <span class="label mono">05 / Kontakt</span>
       <h2>Wolny boks? Trening?<br>Zadzwoń.</h2>
       <a class="phone" href="tel:+48607517175">607-517-175</a>
       <div class="cg">
@@ -596,7 +593,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return
  const n=e.target.querySelector('[data-n]')||(e.target.dataset.n&&e.target);if(n&&!reduce){const end=+n.dataset.n,sm=n.querySelector('small').outerHTML,t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1200);n.innerHTML=Math.round(end*(1-(1-k)**3))+sm;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}}),{threshold:.15});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 const tl=document.getElementById('tl'),prog=document.getElementById('prog'),links=[...document.querySelectorAll('#nl a')];
-const onScroll=()=>{const r=tl.getBoundingClientRect(),k=Math.min(1,Math.max(0,(innerHeight*.85-r.top)/(r.height+innerHeight*.3)));prog.style.setProperty('--p',(k*100).toFixed(1)+'%');
+const onScroll=()=>{if(tl&&prog){const r=tl.getBoundingClientRect(),k=Math.min(1,Math.max(0,(innerHeight*.85-r.top)/(r.height+innerHeight*.3)));prog.style.setProperty('--p',(k*100).toFixed(1)+'%')}
  let cur='';for(const a of links){const s=document.querySelector(a.getAttribute('href'));if(s.getBoundingClientRect().top<innerHeight*.4)cur=a.getAttribute('href')}links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')===cur))};
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 
