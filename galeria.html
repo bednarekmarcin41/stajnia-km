@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Galeria · K&amp;M Stajnia Sportowa Szczecinek</title>
+<meta name="description" content="Galeria zdjęć K&amp;M Stajnia Sportowa w Szczecinku: konie, boksy, parkur, pastwiska i zawody.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5efe3;--ink:#2f2419;--mute:#6e5f4c;--line:rgba(70,50,25,.12);--grad:linear-gradient(100deg,#7a4a22 0%,#a8733d 55%,#c79a5b 100%);--shadow:0 18px 50px -24px rgba(80,55,25,.35)}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;color:var(--ink);font:16.5px/1.65 Lato,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(rgba(245,239,227,.8),rgba(245,239,227,.86)),url(foto/tlo.jpg) center 30%/cover no-repeat}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+header{padding:22px 0}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.logo{color:var(--ink);text-decoration:none;font-size:15px}.logo b{color:#8b5a2b}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px;background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.pri{background:var(--grad);color:#fff;border:0}
+h1{font:700 clamp(40px,6vw,72px)/1.05 "Playfair Display",Georgia,serif;letter-spacing:-.02em;margin:40px 0 12px}
+.lead{color:var(--mute);font-size:18px;max-width:none;margin:0 0 36px}
+.grid{columns:3 280px;column-gap:16px}
+.grid button{display:block;width:100%;margin:0 0 16px;padding:0;border:0;border-radius:18px;overflow:hidden;cursor:zoom-in;background:#fff;box-shadow:var(--shadow);break-inside:avoid}
+.grid img{display:block;width:100%;height:auto;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.grid button:hover img{transform:scale(1.04)}
+.empty{background:rgba(255,255,255,.85);border:1.5px dashed rgba(139,90,43,.35);border-radius:24px;padding:50px 30px;text-align:center}
+.empty h2{font:600 clamp(26px,3vw,36px) "Playfair Display",serif;margin:0 0 8px}
+.empty p{color:var(--mute);margin:0}
+footer{padding:50px 0 30px;color:var(--mute);font-size:14px;text-align:center}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(30,22,14,.94);display:flex;align-items:center;justify-content:center;padding:20px}
+.lb[hidden]{display:none}
+.lb img{max-width:min(94vw,1400px);max-height:84vh;border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.lb p{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#e8dcc6;margin:0}
+.lb button{position:absolute;border:0;background:rgba(255,255,255,.14);color:#fff;width:52px;height:52px;border-radius:50%;font-size:30px;line-height:1;cursor:pointer}
+.lb button:hover{background:rgba(255,255,255,.28)}
+.lb .x{top:16px;right:16px}.lb .pv{left:16px}.lb .nx{right:16px}
+@media(max-width:560px){.lb .pv,.lb .nx{top:auto;bottom:56px}}
+.folders{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:34px}.folders button{position:relative;display:block;height:200px;padding:0;border:3px solid transparent;border-radius:22px;overflow:hidden;cursor:pointer;background:#2f2419;box-shadow:var(--shadow);transition:transform .25s,border-color .25s;text-align:left}.folders button:hover{transform:translateY(-3px)}.folders button[aria-selected=true]{border-color:#a8733d}.folders img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75;transition:opacity .3s}.folders button[aria-selected=true] img,.folders button:hover img{opacity:.92}.folders span{position:absolute;left:0;right:0;bottom:0;padding:40px 20px 16px;background:linear-gradient(transparent,rgba(30,22,14,.85));color:#fff}.folders b{display:block;font:600 26px "Playfair Display",serif}.folders small{color:#e8dcc6;font-size:14px}.ftitle{font:600 clamp(26px,3vw,34px) "Playfair Display",serif;margin:0 0 18px;scroll-margin-top:20px}@media(max-width:700px){.folders{grid-template-columns:minmax(0,1fr)}.folders button{height:140px}}</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="index.html"><b>K&amp;M</b> Stajnia Sportowa</a>
+  <a class="btn" href="index.html#onas">← Wróć na stronę główną</a>
+</div></header>
+
+<main class="wrap">
+  <h1>Galeria zdjęć</h1>
+  <p class="lead">Konie, boksy, parkur, pastwiska i zawody.<br>Zobacz, jak wygląda codzienność w K&amp;M&nbsp;Stajni Sportowej.</p>
+  <div class="folders" id="folders" role="tablist" aria-label="Foldery zdjęć"></div>
+  <h2 class="ftitle" id="ftitle"></h2>
+  <div class="grid" id="grid"></div>
+</main>
+
+<footer><div class="wrap">© K&amp;M Stajnia Sportowa · ul. Sosnowa 34, 78-400 Szczecinek · tel. 607-517-175</div></footer>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Powiększone zdjęcie">
+  <button class="x" id="x" aria-label="Zamknij">×</button>
+  <button class="pv" id="pv" aria-label="Poprzednie zdjęcie">‹</button>
+  <img id="big" alt="">
+  <button class="nx" id="nx" aria-label="Następne zdjęcie">›</button>
+  <p id="cnt"></p>
+</div>
+
+<script>
+/* FOLDERY I ZDJĘCIA: pliki leżą w folderze foto/galeria */
+const FOLDERY={
+ 'Stajnia':['zdjecie-11.jpg','zdjecie-15.jpg','zdjecie-13.jpg','zdjecie-14.jpg','zdjecie-12.jpg','zdjecie-16.jpg'],
+ 'Zawody':['zdjecie-10.jpg','zdjecie-02.jpg','zdjecie-05.jpg','zdjecie-09.jpg','zdjecie-03.jpg','zdjecie-01.jpg','zdjecie-06.jpg','zdjecie-07.jpg','zdjecie-23.jpg'],
+ 'Codzienność':['zdjecie-04.jpg','zdjecie-08.jpg','zdjecie-17.jpg','zdjecie-18.jpg','zdjecie-19.jpg','zdjecie-20.jpg','zdjecie-21.jpg','zdjecie-22.jpg']
+};
+let ZDJECIA=[];
+const grid=document.getElementById('grid'),lb=document.getElementById('lb'),big=document.getElementById('big'),cnt=document.getElementById('cnt'),fold=document.getElementById('folders'),ftitle=document.getElementById('ftitle');let i=0;
+const ile=n=>n+(n===1?' zdjęcie':(n%10>=2&&n%10<=4&&(n%100<10||n%100>=20))?' zdjęcia':' zdjęć');
+fold.innerHTML=Object.keys(FOLDERY).map(k=>'<button type="button" role="tab" data-k="'+k+'"><img src="foto/galeria/'+FOLDERY[k][0]+'" alt=""><span><b>'+k+'</b><small>'+ile(FOLDERY[k].length)+'</small></span></button>').join('');
+function pick(k){ftitle.hidden=false;ZDJECIA=FOLDERY[k];fold.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));ftitle.textContent=k;
+ grid.innerHTML=ZDJECIA.map((f,n)=>'<button type="button" data-n="'+n+'" aria-label="Powiększ zdjęcie '+(n+1)+'"><img src="foto/galeria/'+f+'" alt="'+k+' – zdjęcie '+(n+1)+'" loading="lazy"></button>').join('')}
+fold.addEventListener('click',e=>{const b=e.target.closest('button');if(b){pick(b.dataset.k);ftitle.scrollIntoView({behavior:'smooth',block:'start'})}});
+grid.addEventListener('click',e=>{const b=e.target.closest('button');if(b)open(+b.dataset.n)});
+ftitle.hidden=true;function show(n){i=(n+ZDJECIA.length)%ZDJECIA.length;big.src='foto/galeria/'+ZDJECIA[i];big.alt='Zdjęcie ze stajni K&M '+(i+1);cnt.textContent=(i+1)+' / '+ZDJECIA.length}
+function open(n){show(n);lb.hidden=false;document.body.style.overflow='hidden'}
+function close(){lb.hidden=true;document.body.style.overflow=''}
+document.getElementById('x').onclick=close;
+document.getElementById('pv').onclick=()=>show(i-1);
+document.getElementById('nx').onclick=()=>show(i+1);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)});
+let sx=0;lb.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)show(i+(d<0?1:-1))});
+</script>
+</body>
+</html>
