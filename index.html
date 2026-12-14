@@ -53,7 +53,7 @@ nav.solid{background:rgba(245,239,227,.82);backdrop-filter:blur(16px) saturate(1
 .nl a:hover,.nl a.on{color:var(--ink);background:rgba(139,90,43,.07)}
 .btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 26px;border-radius:999px;font:600 15.5px Inter,sans-serif;text-decoration:none;border:1px solid rgba(70,50,25,.16);background:#fff;color:var(--ink);cursor:pointer;transition:box-shadow .25s,border-color .25s,transform .25s;will-change:transform}
 .btn:hover{border-color:rgba(139,90,43,.45);box-shadow:0 10px 26px -14px rgba(139,90,43,.5)}
-.btn.pri{background:var(--grad);border-color:transparent;color:#fff;box-shadow:0 14px 34px -12px rgba(139,90,43,.6)}
+.btn.pri{background:var(--grad) border-box;border-color:transparent;color:#fff;box-shadow:0 14px 34px -12px rgba(139,90,43,.6)}
 .btn.pri:hover{box-shadow:0 18px 44px -10px rgba(111,127,62,.7)}
 .btn svg{width:16px;height:16px}
 /* hero */
@@ -261,8 +261,8 @@ footer details p{max-width:720px;margin-top:8px}
   <div class="wrap hgrid">
     <div>
       
-      <h1>Stajnia,<br><span class="nw">w której stawiamy</span><br><span class="grad nw">na Twój rozwój.</span></h1>
-      <p class="lead">K&amp;M Stajnia Sportowa w Szczecinku. Pensjonat, trening z trenerem sportu i własny parkur, na którym rozgrywamy zawody w skokach przez przeszkody.</p>
+      <h1>Nasza stajnia to miejsce,<br><span class="nw">w którym stawiamy</span><br><span class="grad nw">na Twój rozwój.</span></h1>
+      <p class="lead">K&amp;M Stajnia Sportowa w Szczecinku.</p>
       <div class="cta">
         <a class="btn pri mag" href="tel:+48607517175"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>607-517-175</a>
         <a class="btn mag" href="#oferta">Zobacz ofertę</a>
@@ -349,21 +349,67 @@ let sx=0;box.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive
       </div>
       <p class="pend">Nasz ośrodek to miejsce nieustannego rozwoju. Nasza infrastruktura stale się powiększa oraz udoskonala, a my wraz z nią!</p>
     </div>
+    <div class="pens rv" id="pz1" hidden>
+      <h3>Trenuj z nami ze swoim koniem!</h3>
+      <p class="pq">Masz własnego konia i chcesz się rozwijać? Przyjedź na trening do K&amp;M, może to będzie idealne miejsce dla Ciebie!</p>
+      <div class="pgrid">
+        <div class="pbox"><span class="mono pk">Treningi</span><ul>
+          <li>Treningi z trenerem PZJ, dopasowane do Ciebie i Twojego konia</li>
+          <li>Praca nad ujeżdżeniem i skokami przez przeszkody</li>
+          <li>Zajęcia indywidualne lub grupowe, zawsze z pełną uwagą trenera</li>
+        </ul></div>
+        <div class="pbox"><span class="mono pk">Dla kogo?</span><ul>
+          <li>Dla jeźdźców, którzy zaczynają przygodę ze sportem</li>
+          <li>Dla zawodników przygotowujących się do startów</li>
+          <li>Dla młodych koni, które dopiero uczą się pracy</li>
+        </ul></div>
+        <div class="pbox"><span class="mono pk">Parkur i zawody</span><ul>
+          <li>Własny parkur, na którym trenujesz w warunkach<br>jak na zawodach</li>
+          <li>Zawody w skokach przez przeszkody organizowane u nas</li>
+          <li>Wsparcie przy pierwszych startach i wyjazdach na zawody</li>
+        </ul></div>
+        <div class="pbox"><span class="mono pk">Dlaczego u nas?</span><ul>
+          <li>Przyjazna atmosfera z ukierunkowaniem na rozwój jeźdźca</li>
+          <li>Indywidualne podejście do każdej pary jeździec–koń</li>
+          <li>Możliwość połączenia treningów z pensjonatem</li>
+        </ul></div>
+      </div>
+      <p class="pend">Zadzwoń, umów pierwszy trening i sprawdź, ile razem możemy osiągnąć!</p>
+    </div>
+    <div class="pens rv" id="pz2" hidden>
+      <h3>Zacznij jeździć konno w naszej szkółce!</h3>
+      <p class="pq">Nie masz konia? Nic nie szkodzi. U nas nauczysz się jeździć od podstaw.</p>
+      <div class="pgrid">
+        <div class="pbox"><span class="mono pk">Nauka jazdy</span><ul>
+          <li>Jazdy dla zupełnie początkujących i dla tych, którzy chcą wrócić do siodła</li>
+          <li>Nauka krok po kroku: stęp, kłus, galop</li>
+          <li>Spokojne, dobrze ułożone konie szkółkowe</li>
+        </ul></div>
+        <div class="pbox"><span class="mono pk">Dla kogo?</span><ul>
+          <li>Dla dzieci, młodzieży i dorosłych</li>
+          <li>Dla osób, które chcą spróbować pierwszy raz</li>
+          <li>Dla tych, którzy chcą rozwijać się dalej</li>
+        </ul></div>
+        <div class="pbox"><span class="mono pk">Więcej niż jazda</span><ul>
+          <li>Nauka czyszczenia, siodłania i opieki nad koniem</li>
+          <li>Poznawanie życia stajni od środka</li>
+          <li>Kontakt z końmi, który daje mnóstwo radości</li>
+        </ul></div>
+        <div class="pbox"><span class="mono pk">Bezpieczeństwo</span><ul>
+          <li>Zajęcia pod okiem instruktora PZJ</li>
+          <li>Jazdy dopasowane do umiejętności jeźdźca</li>
+          <li>Przyjazna atmosfera, w której łatwo nabrać pewności siebie</li>
+        </ul></div>
+      </div>
+      <p class="pend">Zadzwoń i umów pierwszą jazdę. Czekamy na Ciebie w stajni!</p>
+    </div>
 
   </div>
 </section>
 
 <section id="cennik">
   <div class="wrap">
-    <div class="sh rv"><div><span class="label mono">02 / Cennik</span><h2>Proste ceny,<br>bez gwiazdek</h2></div><p>Wybierz jazdę, karnet albo przyjdź na warsztaty. Szczegóły i wolne terminy ustalisz przez telefon.</p></div>
-    <div class="camp rv">
-      <div>
-        <span class="badge mono"><i></i>lato · zapisy telefonicznie</span>
-        <h3>Wakacyjne warsztaty w siodle</h3>
-        <p>Pięć dni z końmi: jazda, opieka nad koniem i życie stajni od środka. Najlepszy sposób na wakacje dla miłośników koni.</p>
-      </div>
-      <div class="cprice"><b>1000<small>zł</small></b><span class="mono">za 5-dniowy udział</span><a class="btn pri mag" href="tel:+48607517175">Zapisz się</a></div>
-    </div>
+    <div class="sh rv"><div><span class="label mono">02 / Cennik</span><h2>Nasz cennik</h2></div></div>
     <div class="prices">
       <div class="pc rv"><span class="mono pk">Jazdy</span>
         <div class="pr"><span>Jazda konna w grupie</span><b>120 zł</b></div>
@@ -500,7 +546,7 @@ const seg=document.getElementById('seg'),pill=document.getElementById('pill'),pi
 seg.insertAdjacentHTML('beforeend',O.map((o,i)=>`<button role="tab" type="button" aria-selected="${i===0}" data-i="${i}">${o.k}</button>`).join(''));
 pics.innerHTML=O.map((o,i)=>`<img src="${o.img}" alt="${o.alt}" class="${i===0?'on':''}" loading="lazy">`).join('');
 const btns=[...seg.querySelectorAll('button')],imgs=[...pics.querySelectorAll('img')];
-const setO=i=>{{const pz=document.getElementById('pensjonat');if(pz)pz.hidden=i!==0;const of=document.querySelector('.offer');if(of)of.style.display=i===0?'none':''}const o=O[i];btns.forEach((b,j)=>b.setAttribute('aria-selected',j===i));imgs.forEach((m,j)=>m.classList.toggle('on',j===i));
+const setO=i=>{{['pensjonat','pz1','pz2'].forEach((id,j)=>{const p=document.getElementById(id);if(p){p.hidden=j!==i;p.classList.add('in')}});const of=document.querySelector('.offer');if(of)of.style.display='none'}const o=O[i];btns.forEach((b,j)=>b.setAttribute('aria-selected',j===i));imgs.forEach((m,j)=>m.classList.toggle('on',j===i));
  const b=btns[i];pill.style.left=b.offsetLeft+'px';pill.style.width=b.offsetWidth+'px';pill.style.top=b.offsetTop+'px';pill.style.height=b.offsetHeight+'px';
  otxt.innerHTML=`<div class="fade"><span class="mono" style="color:var(--lime)">0${i+1} / 0${O.length}</span><h3 style="margin-top:10px">${o.t}</h3><p>${o.d}</p><ul class="list">${o.l.map(x=>`<li>${x}</li>`).join('')}</ul></div><a class="btn pri mag" href="tel:+48607517175">Zapytaj o szczegóły</a>`;
  bindMag(otxt)};
